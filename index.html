@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mientrada.cl | Seguridad Extrema Anti-Portonazos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        .text-highlight-red {
+            color: #ff0000;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.4);
+        }
+
+        .bg-danger-red {
+            background-color: #ff0000;
+        }
+
+        .glass-dark {
+            background: rgba(15, 15, 15, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 0, 0, 0.2);
+        }
+
+        .section-light {
+            background-color: #f8f9fa;
+            color: #000000;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.9));
+        }
+
+        .pulse-danger {
+            animation: pulse-red 1.5s infinite;
+        }
+
+        @keyframes pulse-red {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(255, 0, 0, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 0, 0, 0); }
+        }
+
+        .impact-image {
+            filter: grayscale(20%) contrast(110%);
+            transition: all 0.5s ease;
+        }
+
+        .impact-image:hover {
+            filter: grayscale(0%) contrast(120%);
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass-dark px-6 py-4 flex justify-between items-center border-b border-red-900/30">
+        <div class="text-2xl font-extrabold tracking-tighter">
+            EDIFICIO<span class="text-highlight-red">360</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-[0.2em]">
+            <a href="#riesgo" class="hover:text-red-500 transition">El Riesgo</a>
+            <a href="#tecnologia" class="hover:text-red-500 transition">Tecnología</a>
+            <a href="#sos" class="hover:text-red-500 transition">Emergencia SOS</a>
+            <a href="#contacto" class="text-highlight-red">Contratar</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80" 
+             class="absolute inset-0 w-full h-full object-cover grayscale brightness-50" alt="Seguridad Nocturna">
+        <div class="absolute inset-0 hero-overlay"></div>
+        
+        <div class="relative z-10 text-center px-6 max-w-5xl">
+            <div class="mb-6 inline-flex items-center space-x-2 bg-red-600 px-4 py-1 rounded-full animate-bounce">
+                <i class="fas fa-exclamation-triangle text-white text-xs"></i>
+                <span class="text-white text-[10px] font-black uppercase tracking-widest">Alerta: Portonazos en aumento</span>
+            </div>
+            <h1 class="text-6xl md:text-8xl font-black mb-6 leading-none">
+                TU SEGURIDAD <br>NO ES UN <span class="text-highlight-red">JUEGO.</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                Los controles tradicionales son la llave maestra para los delincuentes. 
+                Bloquea el acceso con <span class="font-bold text-white">mientrada.cl</span> y entra sin detenerte.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="#riesgo" class="bg-danger-red text-white px-12 py-5 rounded-none font-black text-lg hover:bg-white hover:text-black transition duration-300 uppercase tracking-tighter">
+                    Eliminar el Riesgo Ahora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Riesgo: El ejemplo de clonación -->
+    <section id="riesgo" class="py-24 px-6 bg-black">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-5xl font-black mb-8 leading-tight">ASÍ DE FÁCIL <br><span class="text-highlight-red">TE ROBAN LA LLAVE.</span></h2>
+                    <p class="text-gray-400 text-lg mb-8">
+                        No necesitan tu control físico. Un clonador de bolsillo intercepta la radiofrecuencia de tu edificio en segundos. Mientras tú duermes, ellos ya tienen una copia de tu acceso.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-4 border-l-4 border-red-600 pl-6 py-2">
+                            <span class="text-3xl font-black text-red-600">01</span>
+                            <p class="font-bold">Intercepción de señal inalámbrica.</p>
+                        </div>
+                        <div class="flex items-center space-x-4 border-l-4 border-red-600 pl-6 py-2">
+                            <span class="text-3xl font-black text-red-600">02</span>
+                            <p class="font-bold">Duplicación de código en dispositivo pirata.</p>
+                        </div>
+                        <div class="flex items-center space-x-4 border-l-4 border-red-600 pl-6 py-2">
+                            <span class="text-3xl font-black text-red-600">03</span>
+                            <p class="font-bold">Acceso libre a estacionamientos y bodegas.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Imagen de ejemplo de clonación -->
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         class="rounded-lg impact-image grayscale border-2 border-red-600 shadow-[0_0_50px_rgba(255,0,0,0.3)]" alt="Clonación de dispositivos inalámbricos">
+                    <div class="absolute -bottom-6 -right-6 bg-red-600 p-6 font-black text-xl italic uppercase">Clonación Detectada</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Tecnología (Fondo Claro) -->
+    <section id="tecnologia" class="py-24 px-6 section-light">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-20">
+                <span class="text-red-600 font-black uppercase tracking-[0.3em] text-sm">Innovación mientrada.cl</span>
+                <h2 class="text-5xl md:text-6xl font-black mt-4">BLINDA TU ENTRADA.</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-white p-10 shadow-2xl border-b-8 border-red-600 hover:-translate-y-4 transition duration-300">
+                    <div class="text-red-600 text-5xl mb-6"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-2xl font-black mb-4 uppercase">IA Anti-Clonación</h3>
+                    <p class="text-gray-600">Protocolos dinámicos imposibles de replicar. Tu acceso es único y cambia en cada uso.</p>
+                </div>
+                <div class="bg-white p-10 shadow-2xl border-b-8 border-black hover:-translate-y-4 transition duration-300">
+                    <div class="text-black text-5xl mb-6"><i class="fas fa-satellite-dish"></i></div>
+                    <h3 class="text-2xl font-black mb-4 uppercase">Apertura 5G</h3>
+                    <p class="text-gray-600">Abre el portón desde 2 cuadras antes. No te detengas en la calle, entra directamente.</p>
+                </div>
+                <div class="bg-white p-10 shadow-2xl border-b-8 border-red-600 hover:-translate-y-4 transition duration-300">
+                    <div class="text-red-600 text-5xl mb-6"><i class="fas fa-microphone"></i></div>
+                    <h3 class="text-2xl font-black mb-4 uppercase">Comandos de Voz</h3>
+                    <p class="text-gray-600">Mantén las manos en el volante. "Oye Siri, abre el portón" es todo lo que necesitas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección SOS (Fondo Negro) -->
+    <section id="sos" class="py-24 px-6 bg-black relative overflow-hidden">
+        <div class="max-w-6xl mx-auto relative z-10 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 flex justify-center">
+                <div class="relative inline-block">
+                    <img src="https://images.unsplash.com/photo-1527613426441-4da17471b66d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" 
+                         class="rounded-full w-80 h-80 object-cover border-8 border-red-600 pulse-danger grayscale" alt="Asistencia médica de emergencia">
+                </div>
+            </div>
+            <div class="order-1 md:order-2 text-right md:text-left">
+                <h2 class="text-5xl md:text-7xl font-black text-highlight-red mb-6">BOTÓN SOS</h2>
+                <h3 class="text-2xl font-bold mb-6 italic">¿PODRÍAS LLEGAR AL CITÓFONO <br>DURANTE UN INFARTO?</h3>
+                <p class="text-gray-400 text-lg mb-10 leading-relaxed">
+                    Si sufres un problema crítico en tu depto y no puedes llamar por el citófono, presiona el SOS. Alerta instantáneamente al conserje y notifica a tus hijos de inmediato.
+                </p>
+                <div class="inline-flex items-center space-x-6 bg-red-600/10 p-6 border border-red-600">
+                    <div class="text-red-600 text-4xl"><i class="fas fa- ambulance"></i></div>
+                    <p class="text-sm font-black uppercase tracking-widest text-white">Respuesta <br>Crítica Directa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Precios (Fondo Claro) -->
+    <section class="py-24 px-6 section-light">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-5xl font-black mb-4">SEGURIDAD REAL.</h2>
+            <p class="text-xl font-bold text-red-600 mb-12 uppercase">Inversión menor al costo de un café al mes.</p>
+            
+            <div class="bg-black text-white p-16 rounded-none relative shadow-[0_30px_60px_rgba(0,0,0,0.5)]">
+                <div class="absolute top-0 left-0 w-full h-2 bg-red-600"></div>
+                
+                <div class="text-6xl md:text-8xl font-black mb-2">$500</div>
+                <div class="text-xl font-bold text-red-600 mb-10 uppercase tracking-widest">
+                    MENOS QUE UN CAFÉ AL MES
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6 text-left mb-12 border-y border-white/10 py-10">
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-red-600"></i>
+                        <span>Instalación Hardware <strong>COSTO $0</strong></span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-red-600"></i>
+                        <span>Acceso para Portones y Áreas Comunes</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-red-600"></i>
+                        <span>App mientrada.cl con Botón SOS</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-red-600"></i>
+                        <span>Integración con Cámaras de Seguridad</span>
+                    </div>
+                </div>
+
+                <a href="https://wa.me/tu-numero" class="bg-red-600 hover:bg-white hover:text-black text-white px-12 py-5 font-black text-xl transition inline-block w-full">
+                    CAMBIAR A TECNOLOGÍA SEGURA
+                </a>
+            </div>
+            <p class="mt-8 text-gray-500 font-bold uppercase text-xs tracking-widest">Implementación rápida en menos de 48 horas.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 px-6 bg-black border-t border-red-900/20 text-center">
+        <div class="text-2xl font-black mb-6 tracking-tighter">EDIFICIO<span class="text-red-600">360</span></div>
+        <p class="text-[10px] text-gray-600 font-bold uppercase tracking-[0.4em]">
+            &copy; 2026 MIENTRADA.CL - PROTEGIENDO COMUNIDADES EN TODO CHILE
+        </p>
+    </footer>
+
+</body>
+</html>
